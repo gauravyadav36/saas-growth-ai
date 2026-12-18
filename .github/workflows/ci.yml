@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install dev tools
+        run: pip install ruff mypy pytest
+      - name: Lint
+        run: ruff check src tests scripts || true
+      - name: Validate registry
+        run: PYTHONPATH=src python3 -m saas_growth.cli validate
+      - name: Unit tests
+        run: PYTHONPATH=src python3 -m unittest discover -s tests -v
+      - name: Demo workflow
+        run: PYTHONPATH=src python3 -m saas_growth.cli demo
+      - name: Docker build
+        run: docker build -t saas-growth-ai .
