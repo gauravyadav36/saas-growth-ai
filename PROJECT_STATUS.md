@@ -1,6 +1,6 @@
 # Project Status
 
-Updated: 18 Dec 2026 — MVP built and verified locally. Commit `117dac0` (local git only, NOT pushed).
+Updated: 18 Dec 2026 — MVP built, verified, and pushed to https://github.com/gauravyadav36/saas-growth-ai (public).
 
 ## Completed (verified by running, not claimed)
 - 30 agents (A01–A30, 6 departments × 5) registered with config, system prompt, skills, tools, memory permissions, KPIs, `agent_result_v1` schema. Generated packages in `agents/<slug>/`.
@@ -16,7 +16,6 @@ Updated: 18 Dec 2026 — MVP built and verified locally. Commit `117dac0` (local
 - 532 files, 2.2 MB. Zero-dependency core: runs offline at ₹0.
 
 ## Not done / pending (needs your choice, credentials, or money)
-- GitHub push — no repo named; local commit only. Say "push" + repo name to publish.
 - Real company context — demo uses labelled sample SaaS/ICP. Give product, ICP, pricing, website to run real growth work.
 - Real connectors + LLM provider — mocks/deterministic skills until you connect accounts/keys (never assumed, never exposed to LLM).
 - Running PostgreSQL/Redis/Next.js — schema/compose/skeleton provided; Docker is not installed on this machine, so compose was not executed.
