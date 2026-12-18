@@ -1,0 +1,31 @@
+agent:
+  id: A12
+  name: Keyword Intelligence
+  version: 1.0.0
+  department: seo
+  role:
+    description: Research keywords, cluster topics, classify search intent.
+  skills:
+    - keyword-research
+    - search-intent
+  tools:
+    - seo
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - cluster_quality
+    - intent_accuracy
+  output_schema: agent_result_v1

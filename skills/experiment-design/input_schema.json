@@ -1,0 +1,5 @@
+{
+  "title": "experiment-design_input",
+  "type": "object",
+  "additionalProperties": true
+}

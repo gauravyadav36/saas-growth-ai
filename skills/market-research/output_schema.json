@@ -1,0 +1,11 @@
+{
+  "title": "market-research_output",
+  "type": "object",
+  "required": [
+    "skill",
+    "findings",
+    "recommendations",
+    "confidence",
+    "needs_evidence"
+  ]
+}

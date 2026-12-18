@@ -1,0 +1,31 @@
+agent:
+  id: A24
+  name: Product Growth
+  version: 1.0.0
+  department: product
+  role:
+    description: Improve onboarding, activation, feature adoption, product engagement.
+  skills:
+    - onboarding-optimization
+    - funnel-analysis
+  tools:
+    - product_analytics
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - activation_rate
+    - adoption_rate
+  output_schema: agent_result_v1

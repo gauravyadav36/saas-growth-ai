@@ -1,0 +1,32 @@
+agent:
+  id: A07
+  name: SEO Content Creator
+  version: 1.0.0
+  department: content
+  role:
+    description: Produce evidence-based search-focused articles and supporting content.
+  skills:
+    - content-generation
+    - keyword-research
+  tools:
+    - seo
+    - web_search
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - content_quality
+    - organic_conversions
+  output_schema: agent_result_v1

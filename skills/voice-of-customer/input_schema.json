@@ -1,0 +1,5 @@
+{
+  "title": "voice-of-customer_input",
+  "type": "object",
+  "additionalProperties": true
+}

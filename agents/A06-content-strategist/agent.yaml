@@ -1,0 +1,32 @@
+agent:
+  id: A06
+  name: Content Strategist
+  version: 1.0.0
+  department: content
+  role:
+    description: Content strategy, audience mapping, editorial calendars, content portfolio planning.
+  skills:
+    - content-strategy
+    - content-repurposing
+  tools:
+    - analytics
+    - seo
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - content_coverage
+    - pipeline_consistency
+  output_schema: agent_result_v1

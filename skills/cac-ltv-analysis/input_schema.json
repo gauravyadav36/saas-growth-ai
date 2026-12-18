@@ -1,0 +1,5 @@
+{
+  "title": "cac-ltv-analysis_input",
+  "type": "object",
+  "additionalProperties": true
+}

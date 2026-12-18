@@ -1,0 +1,5 @@
+{
+  "title": "partnership-management_input",
+  "type": "object",
+  "additionalProperties": true
+}

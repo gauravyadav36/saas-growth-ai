@@ -1,0 +1,5 @@
+{
+  "title": "creative-testing_input",
+  "type": "object",
+  "additionalProperties": true
+}

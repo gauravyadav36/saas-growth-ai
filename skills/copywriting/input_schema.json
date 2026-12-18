@@ -1,0 +1,5 @@
+{
+  "title": "copywriting_input",
+  "type": "object",
+  "additionalProperties": true
+}

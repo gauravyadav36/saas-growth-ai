@@ -1,0 +1,5 @@
+{
+  "title": "funnel-analysis_input",
+  "type": "object",
+  "additionalProperties": true
+}

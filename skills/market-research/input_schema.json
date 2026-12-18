@@ -1,0 +1,5 @@
+{
+  "title": "market-research_input",
+  "type": "object",
+  "additionalProperties": true
+}

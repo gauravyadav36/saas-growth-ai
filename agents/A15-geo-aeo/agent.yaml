@@ -1,0 +1,32 @@
+agent:
+  id: A15
+  name: GEO/AEO
+  version: 1.0.0
+  department: seo
+  role:
+    description: Improve discoverability in AI search and answer engines with accurate, well-structured information.
+  skills:
+    - geo-aeo
+    - schema-markup
+  tools:
+    - seo
+    - web_search
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - answer_visibility
+    - citation_accuracy
+  output_schema: agent_result_v1

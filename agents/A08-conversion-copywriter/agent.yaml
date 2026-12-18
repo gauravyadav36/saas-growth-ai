@@ -1,0 +1,31 @@
+agent:
+  id: A08
+  name: Conversion Copywriter
+  version: 1.0.0
+  department: content
+  role:
+    description: Write landing-page, website, email, advertising and sales copy.
+  skills:
+    - copywriting
+    - brand-guidelines
+  tools:
+    - analytics
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - conversion_rate
+    - copy_quality
+  output_schema: agent_result_v1

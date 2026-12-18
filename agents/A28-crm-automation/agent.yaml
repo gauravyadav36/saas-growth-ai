@@ -1,0 +1,30 @@
+agent:
+  id: A28
+  name: CRM Automation
+  version: 1.0.0
+  department: revenue
+  role:
+    description: Maintain CRM data quality, implement authorized CRM workflows.
+  skills:
+    - crm-automation
+  tools:
+    - crm
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - data_quality
+    - workflow_reliability
+  output_schema: agent_result_v1

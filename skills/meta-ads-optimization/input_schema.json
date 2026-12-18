@@ -1,0 +1,5 @@
+{
+  "title": "meta-ads-optimization_input",
+  "type": "object",
+  "additionalProperties": true
+}

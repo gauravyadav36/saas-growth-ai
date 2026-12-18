@@ -1,0 +1,32 @@
+agent:
+  id: A14
+  name: Digital PR and Link Building
+  version: 1.0.0
+  department: seo
+  role:
+    description: Identify outreach opportunities, media prospects, legitimate backlink opportunities.
+  skills:
+    - link-building
+    - digital-pr
+  tools:
+    - web_search
+    - email
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - prospect_quality
+    - earned_links
+  output_schema: agent_result_v1

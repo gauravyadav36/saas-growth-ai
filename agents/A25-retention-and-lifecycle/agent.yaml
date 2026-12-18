@@ -1,0 +1,33 @@
+agent:
+  id: A25
+  name: Retention and Lifecycle
+  version: 1.0.0
+  department: product
+  role:
+    description: Analyze churn, retention, lifecycle messaging, referral opportunities.
+  skills:
+    - lifecycle-marketing
+    - cohort-analysis
+  tools:
+    - crm
+    - email
+    - product_analytics
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - retention_rate
+    - churn_reduction
+  output_schema: agent_result_v1

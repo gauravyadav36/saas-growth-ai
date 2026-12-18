@@ -1,0 +1,5 @@
+{
+  "title": "lead-generation_input",
+  "type": "object",
+  "additionalProperties": true
+}

@@ -1,0 +1,32 @@
+agent:
+  id: A03
+  name: Competitor Intelligence
+  version: 1.0.0
+  department: strategy
+  role:
+    description: Discover competitors; compare positioning, pricing, features, acquisition strategies; identify competitive gaps.
+  skills:
+    - competitor-analysis
+    - market-research
+  tools:
+    - web_search
+    - browser_read
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - research_quality
+    - opportunity_identification
+  output_schema: agent_result_v1

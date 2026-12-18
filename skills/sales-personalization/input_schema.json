@@ -1,0 +1,5 @@
+{
+  "title": "sales-personalization_input",
+  "type": "object",
+  "additionalProperties": true
+}

@@ -1,0 +1,5 @@
+{
+  "title": "competitor-analysis_input",
+  "type": "object",
+  "additionalProperties": true
+}

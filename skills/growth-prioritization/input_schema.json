@@ -1,0 +1,5 @@
+{
+  "title": "growth-prioritization_input",
+  "type": "object",
+  "additionalProperties": true
+}

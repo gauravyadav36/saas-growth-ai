@@ -1,0 +1,5 @@
+{
+  "title": "google-ads-optimization_input",
+  "type": "object",
+  "additionalProperties": true
+}

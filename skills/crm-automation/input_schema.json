@@ -1,0 +1,5 @@
+{
+  "title": "crm-automation_input",
+  "type": "object",
+  "additionalProperties": true
+}

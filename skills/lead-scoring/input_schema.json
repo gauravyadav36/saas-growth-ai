@@ -1,0 +1,5 @@
+{
+  "title": "lead-scoring_input",
+  "type": "object",
+  "additionalProperties": true
+}

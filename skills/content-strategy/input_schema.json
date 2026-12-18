@@ -1,0 +1,5 @@
+{
+  "title": "content-strategy_input",
+  "type": "object",
+  "additionalProperties": true
+}

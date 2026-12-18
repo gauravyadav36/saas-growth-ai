@@ -1,0 +1,72 @@
+agents:
+  - {id: A01, name: Chief Growth Officer, department: strategy, slug: A01-chief-growth-officer}
+  - {id: A02, name: Market Intelligence, department: strategy, slug: A02-market-intelligence}
+  - {id: A03, name: Competitor Intelligence, department: strategy, slug: A03-competitor-intelligence}
+  - {id: A04, name: Customer Intelligence, department: strategy, slug: A04-customer-intelligence}
+  - {id: A05, name: Growth Experimentation, department: strategy, slug: A05-growth-experimentation}
+  - {id: A06, name: Content Strategist, department: content, slug: A06-content-strategist}
+  - {id: A07, name: SEO Content Creator, department: content, slug: A07-seo-content-creator}
+  - {id: A08, name: Conversion Copywriter, department: content, slug: A08-conversion-copywriter}
+  - {id: A09, name: Social Media Growth, department: content, slug: A09-social-media-growth}
+  - {id: A10, name: Brand Voice Manager, department: content, slug: A10-brand-voice-manager}
+  - {id: A11, name: Technical SEO, department: seo, slug: A11-technical-seo}
+  - {id: A12, name: Keyword Intelligence, department: seo, slug: A12-keyword-intelligence}
+  - {id: A13, name: Programmatic SEO, department: seo, slug: A13-programmatic-seo}
+  - {id: A14, name: Digital PR and Link Building, department: seo, slug: A14-digital-pr-and-link-building}
+  - {id: A15, name: GEO/AEO, department: seo, slug: A15-geo-aeo}
+  - {id: A16, name: Paid Growth Strategist, department: paid, slug: A16-paid-growth-strategist}
+  - {id: A17, name: Google Ads Manager, department: paid, slug: A17-google-ads-manager}
+  - {id: A18, name: Meta Ads Manager, department: paid, slug: A18-meta-ads-manager}
+  - {id: A19, name: Creative Performance, department: paid, slug: A19-creative-performance}
+  - {id: A20, name: Partnerships and Influencers, department: paid, slug: A20-partnerships-and-influencers}
+  - {id: A21, name: CRO Specialist, department: product, slug: A21-cro-specialist}
+  - {id: A22, name: Landing Page Builder, department: product, slug: A22-landing-page-builder}
+  - {id: A23, name: Funnel Optimization, department: product, slug: A23-funnel-optimization}
+  - {id: A24, name: Product Growth, department: product, slug: A24-product-growth}
+  - {id: A25, name: Retention and Lifecycle, department: product, slug: A25-retention-and-lifecycle}
+  - {id: A26, name: Lead Generation, department: revenue, slug: A26-lead-generation}
+  - {id: A27, name: Sales Outreach, department: revenue, slug: A27-sales-outreach}
+  - {id: A28, name: CRM Automation, department: revenue, slug: A28-crm-automation}
+  - {id: A29, name: Growth Analytics, department: revenue, slug: A29-growth-analytics}
+  - {id: A30, name: Revenue Intelligence, department: revenue, slug: A30-revenue-intelligence}
+skills:
+  - market-research
+  - market-sizing
+  - competitor-analysis
+  - icp-research
+  - customer-persona
+  - voice-of-customer
+  - experiment-design
+  - growth-prioritization
+  - content-strategy
+  - content-generation
+  - copywriting
+  - brand-guidelines
+  - social-distribution
+  - content-repurposing
+  - technical-seo
+  - keyword-research
+  - search-intent
+  - schema-markup
+  - programmatic-seo
+  - link-building
+  - digital-pr
+  - geo-aeo
+  - paid-media-strategy
+  - google-ads-optimization
+  - meta-ads-optimization
+  - creative-testing
+  - partnership-management
+  - cro-analysis
+  - landing-page-development
+  - funnel-analysis
+  - onboarding-optimization
+  - lifecycle-marketing
+  - lead-generation
+  - lead-scoring
+  - sales-personalization
+  - crm-automation
+  - sql-analytics
+  - cohort-analysis
+  - cac-ltv-analysis
+  - revenue-forecasting

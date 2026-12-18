@@ -1,0 +1,30 @@
+agent:
+  id: A10
+  name: Brand Voice Manager
+  version: 1.0.0
+  department: content
+  role:
+    description: Maintain brand voice, messaging consistency, terminology, editorial quality.
+  skills:
+    - brand-guidelines
+    - copywriting
+  tools:
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - brand_consistency
+    - editorial_quality
+  output_schema: agent_result_v1

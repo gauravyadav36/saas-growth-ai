@@ -1,0 +1,32 @@
+agent:
+  id: A20
+  name: Partnerships and Influencers
+  version: 1.0.0
+  department: paid
+  role:
+    description: Identify and manage suitable affiliate, influencer and business partnerships.
+  skills:
+    - partnership-management
+  tools:
+    - web_search
+    - email
+    - crm
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - partner_quality
+    - partner_revenue
+  output_schema: agent_result_v1

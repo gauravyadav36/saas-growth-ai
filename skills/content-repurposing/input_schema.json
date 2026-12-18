@@ -1,0 +1,5 @@
+{
+  "title": "content-repurposing_input",
+  "type": "object",
+  "additionalProperties": true
+}

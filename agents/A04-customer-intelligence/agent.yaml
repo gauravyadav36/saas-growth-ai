@@ -1,0 +1,33 @@
+agent:
+  id: A04
+  name: Customer Intelligence
+  version: 1.0.0
+  department: strategy
+  role:
+    description: Research ICPs, personas, pain points, voice of customer, segmentation, buying behavior.
+  skills:
+    - icp-research
+    - customer-persona
+    - voice-of-customer
+  tools:
+    - web_search
+    - crm
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - persona_accuracy
+    - evidence_coverage
+  output_schema: agent_result_v1

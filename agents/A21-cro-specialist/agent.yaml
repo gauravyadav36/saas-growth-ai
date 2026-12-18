@@ -1,0 +1,32 @@
+agent:
+  id: A21
+  name: CRO Specialist
+  version: 1.0.0
+  department: product
+  role:
+    description: Diagnose conversion barriers, design conversion experiments.
+  skills:
+    - cro-analysis
+    - experiment-design
+  tools:
+    - analytics
+    - product_analytics
+  memory:
+    read:
+      - company_context
+      - research_reports
+    write:
+      - research_reports
+      - agent_executions
+  autonomy:
+    research: true
+    create_reports: true
+    update_internal_database: true
+    publish_external_content: false
+    spend_money: false
+    send_outreach: false
+    deploy_external: false
+  kpis:
+    - conversion_lift
+    - experiment_quality
+  output_schema: agent_result_v1
